@@ -7,7 +7,9 @@
 *.fdb_latexmk
 *.fls
 *.out
+*.pdf
 *.run.*
 *.gz
 *-SAVE-ERROR
 */__pycache__/
+rendered_documents/*

@@ -1,0 +1,62 @@
+%%%%
+% MTecknology's Resume
+%%%%
+% Author: Michael Lustfield
+% License: CC-BY-4
+% - https://creativecommons.org/licenses/by/4.0/legalcode.txt
+%%%%
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage{charter}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{fontawesome5} % Contact icons
+\usepackage{multicol}     % Two-column skills
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+
+\definecolor{accentText}{HTML}{0e6e55}
+\definecolor{accentLine}{HTML}{a16f0b}
+
+\setlength{\multicolsep}{-3pt}
+\setlength{\columnsep}{-1pt}
+
+% PDF text extraction with pdfLaTeX
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\newcommand{\documentTitle}[2]{%
+  \begin{center}
+    {\Huge\color{accentText} #1}
+    \vspace{10pt}
+    {\color{accentLine}\hrule}
+    \vspace{2pt}
+    {\footnotesize #2\par}
+    \vspace{2pt}
+    {\color{accentLine}\hrule}
+  \end{center}
+}
+
+\titleformat{\section}
+  {\vspace{-5pt}\color{accentText}\raggedright\large\bfseries}
+  {}{0pt}{}[\color{accentLine}\titlerule]
+
+\newcommand{\heading}[2]{%
+  \hspace{10pt}#1\hfill#2\\
+}
+\newcommand{\headingBf}[2]{\heading{\textbf{#1}}{\textbf{#2}}}
+\newcommand{\headingIt}[2]{\heading{\textit{#1}}{\textit{#2}}}
+
+\newenvironment{resume_list}{%
+  \small
+  \vspace{-2pt}
+  \begin{itemize}[label={--}, itemsep=0pt, parsep=1pt, leftmargin=30pt]
+}{%
+  \end{itemize}
+}
