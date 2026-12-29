@@ -1,0 +1,95 @@
+{
+  "sections": [
+    "contact",
+    "education",
+    "work_experience",
+    "skills",
+    "projects",
+    "research",
+    "awards",
+    "volunteering",
+    "hobbies"
+  ],
+  "contact": {
+    "name": "William McCann",
+    "email": "william@example.com",
+    "website": "https://wjmccann.com"
+  },
+  "education": {
+    "njit": {
+      "institution": "New Jersey Institute of Technology",
+      "degree": "Master of Science",
+      "major": "Statistical Data Science",
+      "dates": "2021"
+    }
+  },
+  "work_experience": {
+    "java": {
+      "employer": "American Express",
+      "title": "Java Systems Engineer",
+      "dates": "Mar 2025 -- Aug 2026",
+      "bullets": [
+        "Developed Java 17 microservices using Spring Boot and WebFlux.",
+        "Designed systems using CQRS and event sourcing.",
+        "Built GitHub Actions workflows to test changes in Kubernetes."
+      ]
+    },
+    "product": {
+      "employer": "American Express",
+      "title": "Senior Product Analyst",
+      "dates": "Aug 2023 -- Mar 2025",
+      "bullets": ["Led a team of eight engineers building a chatbot."]
+    },
+    "ml": {
+      "employer": "American Express",
+      "title": "Machine Learning Engineer",
+      "dates": "Aug 2021 -- Aug 2023",
+      "bullets": [
+        "Reduced model deployment time from three hours to twenty minutes."
+      ]
+    },
+    "njit": {
+      "employer": "NJIT",
+      "title": "Adjunct Professor",
+      "dates": "Sep 2020 -- May 2026",
+      "bullets": ["Taught discrete mathematics and computer networking."]
+    }
+  },
+  "skills": {
+    "Languages": ["Python", "Java", "Julia"],
+    "Automation": ["Git", "GitHub Actions", "Jenkins"]
+  },
+  "projects": {
+    "movie": {
+      "title": "Movie Ranker",
+      "technologies": ["Python", "AWS Lambda"],
+      "bullets": ["Ranked movies using the Elo rating system."]
+    },
+    "nfl": {
+      "title": "NFL Player Representation Learning",
+      "bullets": ["Visualized player trajectories from NFL tracking data."]
+    }
+  },
+  "research": {
+    "thesis": {
+      "program": "Master’s Thesis",
+      "title": "Theoretical Error Bounds of Stochastic Gradient Descent",
+      "dates": "2020 -- 2021"
+    }
+  },
+  "awards": {
+    "teaching": {
+      "title": "Excellence in Teaching by an Adjunct Instructor",
+      "dates": "2022, 2024"
+    }
+  },
+  "volunteering": {
+    "tutor": {
+      "organization": "Covenant House Newark",
+      "title": "Math Tutor",
+      "dates": "2025 -- Present",
+      "bullets": ["Tutored students in arithmetic through calculus."]
+    }
+  },
+  "hobbies": ["Playing Guitar Hero", "Volunteering at a haunted woods walk"]
+}

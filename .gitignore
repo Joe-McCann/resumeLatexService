@@ -13,3 +13,7 @@
 *-SAVE-ERROR
 */__pycache__/
 rendered_documents/*
+.venv/*
+node_modules/
+dist/
+*.local

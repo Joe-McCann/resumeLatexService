@@ -1,0 +1,13 @@
+\BLOCK{if skills is defined and skills}
+    \section{Skills}
+
+    \begin{multicols}{2}
+        \begin{itemize}[itemsep=1pt, parsep=1pt, leftmargin=75pt]
+            \BLOCK{for category, entries in skills.items()}
+                \BLOCK{if entries}
+                    \item[\textbf{\VAR{category}}] \VAR{entries | join(", ")}
+                \BLOCK{endif}
+            \BLOCK{endfor}
+        \end{itemize}
+    \end{multicols}
+\BLOCK{endif}

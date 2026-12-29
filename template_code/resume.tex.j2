@@ -1,0 +1,9 @@
+\BLOCK{include "headers.tex.j2"}
+
+\begin{document}
+
+\BLOCK{for section in sections}
+    \BLOCK{include "sections/" ~ section ~ ".tex.j2"}
+\BLOCK{endfor}
+
+\end{document}

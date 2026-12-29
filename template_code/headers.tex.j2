@@ -60,34 +60,3 @@
 }{%
   \end{itemize}
 }
-
-%=========================%
-% Work Experience Macros  %
-%=========================%
-
-% Work experience section
-\newenvironment{workExperience}{
-    \section{Work Experience}
-}{}
-
-% Employer name and employment dates
-\newcommand{\employer}[2]{
-    \headingBf{#1}{#2}
-}
-
-% Position title and position dates
-\newcommand{\position}[2]{
-    \headingIt{#1}{#2}
-}
-
-% List of accomplishments
-\newenvironment{accomplishments}{
-    \begin{resume_list}
-}{
-    \end{resume_list}
-}
-
-% Individual accomplishment
-\newcommand{\accomplishment}[1]{
-    \item #1
-}

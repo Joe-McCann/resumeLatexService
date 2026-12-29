@@ -1,0 +1,19 @@
+\section{Work Experience}
+
+\BLOCK{for job in work_experience.values()}
+
+    \BLOCK{if loop.changed(job.employer)}
+        \headingBf{\VAR{job.employer}}{}
+    \BLOCK{endif}
+
+    \headingIt{\VAR{job.title}}{\VAR{job.dates}}
+
+    \BLOCK{if job.bullets}
+        \begin{resume_list}
+            \BLOCK{for bullet in job.bullets}
+                \item \VAR{bullet}
+            \BLOCK{endfor}
+        \end{resume_list}
+    \BLOCK{endif}
+
+\BLOCK{endfor}

@@ -1,0 +1,17 @@
+\section{Awards and Achievements}
+
+\BLOCK{for award in awards.values()}
+    \headingBf{\VAR{award.title}}{\VAR{award.dates}}
+
+    \BLOCK{if award.get("institution")}
+        \headingIt{\VAR{award.institution}}{}
+    \BLOCK{endif}
+
+    \BLOCK{if award.get("department")}
+        \headingIt{\VAR{award.department}}{}
+    \BLOCK{endif}
+
+    \BLOCK{if not loop.last}
+        \vspace{3pt}
+    \BLOCK{endif}
+\BLOCK{endfor}

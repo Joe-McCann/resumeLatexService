@@ -1,0 +1,18 @@
+\section{Education}
+
+\BLOCK{for entry in education.values()}
+    \headingBf{\VAR{entry.institution}}{\VAR{entry.dates}}
+    \headingIt{\VAR{entry.degree}}{}
+
+    \BLOCK{if entry.get("major")}
+        \headingIt{\VAR{entry.major}}{}
+    \BLOCK{endif}
+
+    \BLOCK{if entry.get("gpa")}
+        \headingIt{GPA: \VAR{entry.gpa}}{}
+    \BLOCK{endif}
+
+    \BLOCK{if not loop.last}
+        \vspace{3pt}
+    \BLOCK{endif}
+\BLOCK{endfor}

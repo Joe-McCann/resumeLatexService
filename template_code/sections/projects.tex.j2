@@ -1,0 +1,23 @@
+\BLOCK{if projects is defined and projects}
+    \section{Projects}
+
+    \BLOCK{for project in projects.values()}
+        \headingBf{\VAR{project.title}}{\VAR{project.get("dates", "")}}
+
+        \BLOCK{if project.get("technologies")}
+            \headingIt{\VAR{project.technologies | join(", ")}}{}
+        \BLOCK{endif}
+
+        \BLOCK{if project.get("bullets")}
+            \begin{resume_list}
+                \BLOCK{for bullet in project.bullets}
+                    \item \VAR{bullet}
+                \BLOCK{endfor}
+            \end{resume_list}
+        \BLOCK{endif}
+
+        \BLOCK{if not loop.last}
+            \vspace{3pt}
+        \BLOCK{endif}
+    \BLOCK{endfor}
+\BLOCK{endif}

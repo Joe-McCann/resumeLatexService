@@ -1,0 +1,31 @@
+\BLOCK{if research is defined and research}
+    \section{Research}
+
+    \BLOCK{for entry in research.values()}
+        \headingBf{\VAR{entry.program}}{\VAR{entry.get("dates", "")}}
+
+        \BLOCK{if entry.get("title")}
+            \headingIt{\VAR{entry.title}}{}
+        \BLOCK{endif}
+
+        \BLOCK{if entry.get("advisor")}
+            \headingIt{Advisor: \VAR{entry.advisor}}{}
+        \BLOCK{endif}
+
+        \BLOCK{if entry.get("institution")}
+            \headingIt{\VAR{entry.institution}}{}
+        \BLOCK{endif}
+
+        \BLOCK{if entry.get("bullets")}
+            \begin{resume_list}
+                \BLOCK{for bullet in entry.bullets}
+                    \item \VAR{bullet}
+                \BLOCK{endfor}
+            \end{resume_list}
+        \BLOCK{endif}
+
+        \BLOCK{if not loop.last}
+            \vspace{3pt}
+        \BLOCK{endif}
+    \BLOCK{endfor}
+\BLOCK{endif}

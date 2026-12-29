@@ -1,0 +1,24 @@
+\BLOCK{set sep = joiner(" ~ \\textbar{} ~ ")}
+
+\documentTitle{\VAR{contact.name}}{%
+    \BLOCK{if contact.get("phone")}
+        \VAR{sep()}%
+        \href{tel:\VAR{contact.phone}}{%
+            \raisebox{-0.05\height} \faPhone\ \VAR{contact.phone}}%
+    \BLOCK{endif}
+    \BLOCK{if contact.get("email")}
+        \VAR{sep()}%
+        \href{mailto:\VAR{contact.email}}{%
+            \raisebox{-0.15\height} \faEnvelope\ \VAR{contact.email}}%
+    \BLOCK{endif}
+    \BLOCK{if contact.get("website")}
+        \VAR{sep()}%
+        \href{\VAR{contact.website}}{%
+            \raisebox{-0.15\height} \faBlog\ \VAR{contact.website}}%
+    \BLOCK{endif}
+    \BLOCK{if contact.get("github")}
+        \VAR{sep()}%
+        \href{\VAR{contact.github}}{%
+            \raisebox{-0.15\height} \faGithub\ \VAR{contact.github}}%
+    \BLOCK{endif}
+}

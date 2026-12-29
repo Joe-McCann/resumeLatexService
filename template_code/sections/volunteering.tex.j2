@@ -1,0 +1,23 @@
+\BLOCK{if volunteering is defined and volunteering}
+    \section{Volunteering}
+
+    \BLOCK{for entry in volunteering.values()}
+        \headingBf{\VAR{entry.organization}}{\VAR{entry.get("dates", "")}}
+
+        \BLOCK{if entry.get("title")}
+            \headingIt{\VAR{entry.title}}{}
+        \BLOCK{endif}
+
+        \BLOCK{if entry.get("bullets")}
+            \begin{resume_list}
+                \BLOCK{for bullet in entry.bullets}
+                    \item \VAR{bullet}
+                \BLOCK{endfor}
+            \end{resume_list}
+        \BLOCK{endif}
+
+        \BLOCK{if not loop.last}
+            \vspace{3pt}
+        \BLOCK{endif}
+    \BLOCK{endfor}
+\BLOCK{endif}
