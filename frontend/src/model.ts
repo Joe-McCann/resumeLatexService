@@ -40,8 +40,7 @@ export type DocumentState = {
   extras: Record<string, unknown>;
 };
 export const item = (text = ""): Item => ({
-  id: crypto.randomUUID(),
-  included: true,
+  ...itemIdentity(),
   text,
 });
 export function newEntry(key: string): Entry {
@@ -52,7 +51,10 @@ function itemIdentity() {
 }
 export function reorder<T>(items: T[], from: number, to: number) {
   if (from < 0 || to < 0 || from >= items.length || to >= items.length) return;
-  items.splice(to, 0, items.splice(from, 1)[0]);
+  const removed = items.splice(from, 1);
+  const element = removed[0];
+
+  items.splice(to, 0, element);
 }
 function object(value: unknown, where: string): Record<string, unknown> {
   if (!value || typeof value !== "object" || Array.isArray(value))
