@@ -8,12 +8,12 @@ LATEX_ESCAPES = str.maketrans({
 })
 class Resume:
 
-    def __init__(self, json_file):
+    def __init__(self, json_file, template_location="template_code/MIT"):
         with open(json_file, "r", encoding="utf-8") as file:
             self.resume_data = json.load(file)
 
         self.env = Environment(
-            loader=FileSystemLoader("template_code"),
+            loader=FileSystemLoader(template_location),
             block_start_string=r"\BLOCK{",
             block_end_string="}",
             variable_start_string=r"\VAR{",

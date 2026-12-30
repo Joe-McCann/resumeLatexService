@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Resume Creator",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

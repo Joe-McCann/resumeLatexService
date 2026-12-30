@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { previewResume } from "./preview";
 import { createRoot } from "react-dom/client";
 import { Outline } from "./components/Outline";
 import { Editor } from "./components/Editor";
@@ -29,6 +30,7 @@ function App() {
   const [active, select] = useState<Kind>("work_experience");
   const [filename, setFilename] = useState("Sample resume");
   const [error, setError] = useState("");
+  const [rendering, setRendering] = useState(false);
   const [dirty, setDirty] = useState(false);
   const file = useRef<HTMLInputElement>(null);
   const current = doc.sections.findIndex((s) => s.id === active);
@@ -63,6 +65,22 @@ function App() {
       setError("");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not read JSON.");
+    }
+  }
+  async function preview() {
+    setRendering(true);
+    setError("");
+
+    try {
+      await previewResume(doc);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Could not preview PDF."
+      );
+    } finally {
+      setRendering(false);
     }
   }
   function save(full: boolean) {
@@ -113,11 +131,17 @@ function App() {
             Save full JSON
           </button>
           <button
-            className="primary"
             title="Download selected content as resume.json"
             onClick={() => save(false)}
           >
             Export resume
+          </button>
+          <button
+            className="primary"
+            disabled={rendering}
+            onClick={preview}
+          >
+            {rendering ? "Rendering…" : "Preview PDF"}
           </button>
         </div>
       </header>

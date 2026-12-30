@@ -1,0 +1,117 @@
+{
+    "sections": [
+        {
+            "type": "contact"
+        },
+        {
+            "type": "hobbies"
+        },
+        {
+            "type": "education"
+        },
+        {
+            "type": "awards"
+        },
+        {
+            "type": "skills"
+        },
+        {
+            "type": "research"
+        },
+        {
+            "type": "work_experience",
+            "items": [
+                "amex_java_systems_engineer",
+                "amex_machine_learning_engineer",
+                "njit_adjunct_discrete_mathematics"
+            ]
+        },
+        {
+            "type": "projects"
+        },
+        {
+            "type": "volunteering"
+        }
+    ],
+    "work_experience": {
+        "amex_java_systems_engineer": {
+            "employer": "American Express",
+            "title": "Java Systems Engineer",
+            "dates": "March 2025 -- August 2026",
+            "bullets": [
+                "Developed high reliability microservices in Java 17 utilizing Springboot and Webflux",
+                "Designed systems using Domain Driven Design Principles, CQRS, and Event Sourcing"
+            ]
+        },
+        "amex_senior_product_analyst": {
+            "employer": "American Express",
+            "title": "Senior Product Analyst",
+            "dates": "August 2023 -- March 2025",
+            "bullets": [
+                "Led team of 8 engineers to create and design GenAI based chatbot for users",
+                "Co-designed backend GenAI architecture to minimize risk related to hallucinations and LLM errors"
+            ]
+        },
+        "amex_machine_learning_engineer": {
+            "employer": "American Express",
+            "title": "Machine Learning Engineer",
+            "dates": "August 2021 -- August 2023",
+            "bullets": [
+                "Designed and implemented CI/CD on Gitlab using Linux scripts, reducing ML model deployment time from 3 hours to 20 minutes",
+                "Developed high performance async Python API responsible for serving over 1 million requests per day"
+            ]
+        },
+        "amex_software_engineering_intern": {
+            "employer": "American Express",
+            "title": "Software Engineering Intern",
+            "dates": "June 2019 -- August 2019",
+            "bullets": [
+                "Conducted over 20 user interviews to determine key pain points for engineers utilizing team software",
+                "Wrote slackbot in Python to notify users of outages of key project dependencies in integration testing environment"
+            ]
+        },
+        "njit_adjunct_computer_networking": {
+            "employer": "New Jersey Institute of Technology",
+            "title": "Adjunct Professor for Computer Networking",
+            "dates": "September 2024 -- May 2026",
+            "bullets": [
+                "Instructed over 100 students on fundementals of Computer Networking",
+                "Taught Wireshark and Networking protocols such as TCP, UDP, IP, ARP, DHCP, and DNS"
+            ]
+        },
+        "njit_adjunct_discrete_mathematics": {
+            "employer": "New Jersey Institute of Technology",
+            "title": "Adjunct Professor for Discrete Mathematics",
+            "dates": "September 2020 -- Spring 2024, Spring 2025",
+            "bullets": [
+                "Published free course notes for anyone at https://wjmccann.com",
+                "Taught students algorithmic design and analytical thinking"
+            ]
+        },
+        "tiktok_content_creator": {
+            "employer": "TikTok",
+            "title": "Mathematics and Computer Science Content Creator",
+            "dates": "February 2021 -- Present",
+            "bullets": [
+                "Created TikTok channel for educating people on the beauty and fun of mathematics, amassing 150,000 followers receiving 50+ million views",
+                "Individually planned and created weekly videos detailing interesting problems for viewers of various educational levels"
+            ]
+        },
+        "mathworks_software_engineering_intern": {
+            "employer": "Mathworks",
+            "title": "Software Engineering Intern",
+            "dates": "June 2020 -- August 2020",
+            "bullets": [
+                "Implemented Simulink compiler plugin to help speed up user efficiency with S-Functions using C++"
+            ]
+        },
+        "girls_who_code_teaching_assistance": {
+            "employer": "Girls Who Code",
+            "title": "Teaching Assistance",
+            "dates": "June 2017 -- August 2017",
+            "bullets": [
+                "Assisted in leading a class of 30 high school girls with minimal programming experience through a curriculum designed to teach them the fundamentals of coding"
+            ]
+        }
+    }
+}

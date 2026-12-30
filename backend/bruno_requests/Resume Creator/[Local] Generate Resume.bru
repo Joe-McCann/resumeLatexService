@@ -1,0 +1,316 @@
+meta {
+  name: [Local] Generate Resume
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/api/resumes/render?template=MIT
+  body: json
+  auth: none
+}
+
+params:query {
+  template: MIT
+}
+
+body:json {
+  {
+      "sections": [
+          "contact",
+          "hobbies",
+          "education",
+          "awards",
+          "skills",
+          "research",
+          "work_experience",
+          "projects",
+          "volunteering"
+      ],
+      "contact" : {
+          "name": "William Frank McCan",
+          "email": "bill.mccann@hotmal.com",
+          "phone": "732-609-7755",
+          "website": "https://wjmccann.com",
+          "github": "https://github.com/Joe-McCann"
+      },
+      "awards": {
+          "excellence_in_teaching": {
+              "title": "Excellence in Teaching by an Adjunct Instructor",
+              "dates": "2022, 2024",
+              "institution": "New Jersey Institute of Technology",
+              "department": "Ying Wu College of Computer Science"
+          },
+          "sigma_xi_poster": {
+              "title": "Best Undergraduate Poster in Mathematics and Computer Science Research",
+              "dates": "2019",
+              "institution": "Sigma Xi Annual Conference"
+          },
+          "outstanding_student": {
+              "title": "Outstanding Student of the Year",
+              "dates": "2019",
+              "institution": "New Jersey Institute of Technology",
+              "department": "Department of Mathematics"
+          }
+      },
+      "education": {
+          "njit_doctorate": {
+              "institution": "New Jersey Institute of Technology",
+              "dates": "2026 -- Present",
+              "degree": "Doctor of Science",
+              "major": "Statistical Data Science"
+          },
+          "njit_masters": {
+              "institution": "New Jersey Institute of Technology",
+              "dates": "2021",
+              "degree": "Master of Science",
+              "major": "Statistical Data Science"
+          },
+          "njit_bachelors": {
+              "institution": "New Jersey Institute of Technology",
+              "dates": "2020",
+              "degree": "Bachelor of Science",
+              "major": "Double Major in Computer Science and Applied Mathematics"
+          }
+      },
+      "hobbies": [
+          "Every year I volunteer at a haunted woods walk and scare teenagers with a Ghillie Suit",
+          "I have a math education TikTok channel with over 150,000 followers",
+          "I give my students extra credit for sharing their problems to their classmates and asking for advice",
+          "I am extremely experimental with food I cook, most recently I made a PB and J Hot Dog (it was not good)",
+          "I am good at Guitar Hero, and can play Through The Fire and the Flames on Expert"
+      ],
+      "projects": {
+          "movie_ranker": {
+              "title": "Movie Ranker",
+              "technologies": ["Python", "AWS Lambda", "K-Means"],
+              "bullets": [
+                  "Developed a Python application to rank movies using the Elo rating system",
+                  "Implemented K-Means clustering to categorize movies into quality tiers",
+                  "Deployed a serverless API using AWS Lambda"
+              ]
+          },
+          "nfl_big_data_bowl": {
+              "title": "NFL Player Representation Learning",
+              "technologies": ["Python", "PyTorch", "Pandas", "Plotly"],
+              "bullets": [
+                  "Investigated relationships between NFL Combine performance and professional player movement using tracking data",
+                  "Developed a data processing pipeline for extracting and transforming spatiotemporal player tracking sequences",
+                  "Implemented clustering and dimensionality reduction techniques to identify patterns in player utilization",
+                  "Created an interactive visualization library for animating NFL plays and Combine drills"
+              ]
+          },
+          "resume_generator": {
+              "title": "Modular LaTeX Document Generator",
+              "technologies": ["Python", "Jinja2", "LaTeX", "JSON"],
+              "bullets": [
+                  "Developed a configurable document generation system using structured JSON data and reusable LaTeX templates",
+                  "Designed a modular templating architecture supporting dynamic content selection and section ordering",
+                  "Automated PDF compilation using Python subprocesses and latexmk"
+              ]
+          },
+          "bayesian_sample_size": {
+              "title": "Bayesian Sample Size Estimation",
+              "bullets": [
+                  "Investigated sample size requirements for Bayesian analysis of Bernoulli trials using Beta conjugate priors",
+                  "Developed a heuristic for estimating required sample sizes given desired highest density interval widths and credibility levels",
+                  "Analyzed worst-case posterior uncertainty across possible experimental outcomes"
+              ]
+          },
+          "minecraft_strongholds": {
+              "title": "Geometric Analysis of Procedural Structure Generation",
+              "technologies": ["Python", "Java", "Matplotlib"],
+              "bullets": [
+                  "Analyzed Java source code to mathematically characterize procedural structure placement in Minecraft",
+                  "Developed geometric models of randomized concentric ring generation and biome-dependent positional adjustments",
+                  "Investigated worst-case distance bounds for nearest-structure identification under spatial uncertainty"
+              ]
+          },
+          "random_gradient_maps": {
+              "title": "Random Gradient Maps and Elo Rating Systems",
+              "technologies": ["Julia"],
+              "bullets": [
+                  "Investigated the relationship between Elo rating updates and stochastic gradient descent",
+                  "Developed numerical simulations to study the behavior of random gradient maps",
+                  "Explored connections between dynamical systems, optimization, and statistical ranking methodologies"
+              ]
+          },
+          "eigenfaces": {
+              "title": "Facial Recognition Using Eigenfaces",
+              "technologies": ["Python", "NumPy", "Scikit-learn"],
+              "bullets": [
+                  "Implemented principal component analysis using singular value decomposition for facial image dimensionality reduction",
+                  "Investigated reconstruction quality and information retention across different latent space dimensions",
+                  "Evaluated facial recognition performance using K-nearest neighbors and logistic regression classifiers"
+              ]
+          }
+      },
+      "research": {
+          "masters_thesis": {
+              "program": "Master’s Thesis",
+              "title": "Theoretical Error Bounds of Stochastic Gradient Descent",
+              "dates": "September 2020 -- May 2021",
+              "institution": "New Jersey Institute of Technology",
+              "bullets": [
+                  "Analyzed error bounds and convergence properties of generic function splittings under stochastic gradient descent",
+                  "Applied partial differential equation approximations to investigate the long-term behavior of stochastic gradient descent",
+                  "Investigated the regularizing effects of stochastic gradient descent when applied to non-convex optimization problems"
+              ]
+          },
+          "extreems_qed": {
+              "program": "EXTREEMS-QED Program",
+              "title": "Simulating Large Systems of Neurons Using Differential Equations",
+              "dates": "January 2018 -- December 2018",
+              "advisor": "Professor Casey Diekman",
+              "institution": "New Jersey Institute of Technology",
+              "bullets": [
+                  "Participated in a year-long collaborative research project investigating mathematical models of neuronal networks",
+                  "Designed and developed an application that generates MATLAB files to simulate networks of Hodgkin-Huxley neurons",
+                  "Implemented generalized network generation with randomized connections exhibiting linear O(n) scaling",
+                  "Presented research findings at two conferences"
+              ]
+          }
+      },
+      "skills": {
+          "Courses": [
+              "Linear Algebra",
+              "Machine Learning",
+              "Numerical PDEs",
+              "Regression Analysis",
+              "PDE Modeling"
+          ],
+          "Languages": [
+              "Python",
+              "Bash",
+              "C++",
+              "Java",
+              "JavaScript",
+              "Spanish"
+          ],
+          "Database": [
+              "MySQL",
+              "PostgreSQL",
+              "NoSQL",
+              "MongoDB"
+          ],
+          "Automation": [
+              "Git",
+              "GitHub Actions",
+              "GitLab CI/CD",
+              "Jenkins"
+          ],
+          "Cloud": [
+              "RESTful APIs",
+              "AWS",
+              "Docker"
+          ],
+          "Dev OS": [
+              "Linux",
+              "macOS",
+              "Windows"
+          ],
+          "Product": [
+              "Agile",
+              "Technical Communication",
+              "Requirements Gathering"
+          ],
+          "AI/ML": [
+              "PyTorch",
+              "LLMs (GPT, Claude, etc.)",
+              "Data Science",
+              "Regression"
+          ]
+      },    
+      "volunteering": {
+          "covenant_house": {
+              "organization": "Covenant House Newark",
+              "title": "Math Tutor",
+              "dates": "August 2025 -- Present",
+              "bullets": [
+                  "Tutored unhoused youth in Newark in mathematical subjects ranging from basic arithmetic to calculus"
+              ]
+          }
+      },
+      "work_experience": {
+          "amex_java_systems_engineer": {
+              "employer": "American Express",
+              "title": "Java Systems Engineer",
+              "dates": "March 2025 -- August 2026",
+              "bullets": [
+                  "Developed high reliability microservices in Java 17 utilizing Springboot and Webflux",
+                  "Designed systems using Domain Driven Design Principles, CQRS, and Event Sourcing"
+              ]
+          },
+          "amex_senior_product_analyst": {
+              "employer": "American Express",
+              "title": "Senior Product Analyst",
+              "dates": "August 2023 -- March 2025",
+              "bullets": [
+                  "Led team of 8 engineers to create and design GenAI based chatbot for users",
+                  "Co-designed backend GenAI architecture to minimize risk related to hallucinations and LLM errors"
+              ]
+          },
+          "amex_machine_learning_engineer": {
+              "employer": "American Express",
+              "title": "Machine Learning Engineer",
+              "dates": "August 2021 -- August 2023",
+              "bullets": [
+                  "Designed and implemented CI/CD on Gitlab using Linux scripts, reducing ML model deployment time from 3 hours to 20 minutes",
+                  "Developed high performance async Python API responsible for serving over 1 million requests per day"
+              ]
+          },
+          "amex_software_engineering_intern": {
+              "employer": "American Express",
+              "title": "Software Engineering Intern",
+              "dates": "June 2019 -- August 2019",
+              "bullets": [
+                  "Conducted over 20 user interviews to determine key pain points for engineers utilizing team software",
+                  "Wrote slackbot in Python to notify users of outages of key project dependencies in integration testing environment"
+              ]
+          },
+          "njit_adjunct_computer_networking": {
+              "employer": "New Jersey Institute of Technology",
+              "title": "Adjunct Professor for Computer Networking",
+              "dates": "September 2024 -- May 2026",
+              "bullets": [
+                  "Instructed over 100 students on fundementals of Computer Networking",
+                  "Taught Wireshark and Networking protocols such as TCP, UDP, IP, ARP, DHCP, and DNS"
+              ]
+          },
+          "njit_adjunct_discrete_mathematics": {
+              "employer": "New Jersey Institute of Technology",
+              "title": "Adjunct Professor for Discrete Mathematics",
+              "dates": "September 2020 -- Spring 2024, Spring 2025",
+              "bullets": [
+                  "Published free course notes for anyone at https://wjmccann.com",
+                  "Taught students algorithmic design and analytical thinking"
+              ]
+          },
+          "tiktok_content_creator": {
+              "employer": "TikTok",
+              "title": "Mathematics and Computer Science Content Creator",
+              "dates": "February 2021 -- Present",
+              "bullets": [
+                  "Created TikTok channel for educating people on the beauty and fun of mathematics, amassing 150,000 followers receiving 50+ million views",
+                  "Individually planned and created weekly videos detailing interesting problems for viewers of various educational levels"
+              ]
+          },
+          "mathworks_software_engineering_intern": {
+              "employer": "Mathworks",
+              "title": "Software Engineering Intern",
+              "dates": "June 2020 -- August 2020",
+              "bullets": [
+                  "Implemented Simulink compiler plugin to help speed up user efficiency with S-Functions using C++"
+              ]
+          },
+          "girls_who_code_teaching_assistance": {
+              "employer": "Girls Who Code",
+              "title": "Teaching Assistance",
+              "dates": "June 2017 -- August 2017",
+              "bullets": [
+                  "Assisted in leading a class of 30 high school girls with minimal programming experience through a curriculum designed to teach them the fundamentals of coding"
+              ]
+          }
+      }
+  }
+}
